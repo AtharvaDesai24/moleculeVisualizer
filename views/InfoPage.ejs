@@ -1,0 +1,202 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title><%= data.compName %></title>
+ <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+
+</head>
+<body>
+  <div class="header">
+   
+    <div class="titl ">Molecule visualizer <i class="fa-solid fa-flask-vial"></i></div>
+  </div>
+  <a href="/chem"><div class="back_btn"><span><i class="fa-solid fa-house"></i>Home</span></div></a>
+
+ <div class="cont_info">
+  <div class="box1">
+    <div class="compound_name"><h1><u><%= data.compName %></u></h1></div>
+    <a href="/chem/<%= id %>/3d"            style="text-decoration: none; color: black;">
+      <div class="image"><img src="<%= data.mole_img %>" height="85%" width="100%"><br>
+        <h3 class="str_text" >Tap to Visualize molecule in 3D space</h3>
+      </div>
+    </a>
+    
+  
+    </div>
+   
+    
+    <div class="box2">
+      <i class="fa-solid fa-flask m"></i>
+   <div class="iupac k"><i class="fa-solid fa-star"></i> &nbsp;<p>IUPAC:-</p><%= data.iupac %></div><br>
+   <div class="molForm k"><i class="fa-solid fa-star"></i> &nbsp;<p>Molecular formula:-</p><%= data.mol_formula %></div><br>
+   <div class="molWeight k"><i class="fa-solid fa-star"></i>&nbsp;  <p>Molecular Weight:-</p><%= data.mole_weight %></div><br>
+   <div class="info k"><i class="fa-solid fa-star"></i> &nbsp;<p>Information:-</p><br><br>&nbsp;<%= data.info %></div><br>
+
+   </div>
+ </div>
+
+
+
+
+
+
+   
+  
+   <footer>
+    <div class="botm">
+    
+        <div class="thank"> &nbsp;&nbsp;&nbsp;Created By &nbsp; <i class="fa-solid fa-gun"></i>:-</div>
+        <div class="prn">
+      
+     Atharva Desai &nbsp; <i class="fa-solid fa-bolt"></i>:-B24IT1122 <br>
+    
+        </div>
+    </div>
+    </footer>
+
+
+
+
+
+
+
+
+
+   <style>
+    body{
+    margin: 0px;
+
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+.cont_info{
+  width: fit-content;
+  height: fit-content;
+    display: flex;
+   justify-content: space-between;
+}
+
+a{
+  text-decoration: none;
+  color: black;
+}
+
+.m{
+  position: relative;
+  left:32px;
+  top: 10px;
+
+  font-size: 30px;
+}
+
+
+.box1{
+    height:700px;
+    width: 40%;
+   /* background-color: aqua;*/
+   position: relative;
+   bottom: 60px;
+   left: 25px;
+   text-align: center;
+   font-size: 22px;
+
+}
+.image{
+    height: 550px;
+    width: 100%;
+    background-color: blanchedalmond;
+    border: 4px black solid;
+
+}
+.compound_name{
+    height: fit-content;
+    width: fit-content;
+     font-family: cursive;
+     font-size: 22px;
+     
+}
+.box2{
+    height: fit-content;
+    width: 50%;
+    background-color: rgba(154, 221, 238, 0.903);
+    font-size: 24px;
+    font-family: 'Times New Roman', Times, serif;
+    border: 5px black solid;
+    border-radius: 18px;
+}
+
+.k{
+    margin: 20px;
+    font-family: monospace;
+}
+
+.k p{
+  color: rgb(75, 104, 179);
+  display: inline;
+}
+
+
+
+
+.header{
+    height: 75px;
+    width: 100%;
+     padding-top: 15px;
+    background-color: rgb(99, 213, 203);
+    border-bottom: 6px black;
+    text-align: center;
+    font-size: 32px;
+}
+.back_btn{
+    font-size: 20px;
+    height: 55px;
+    width: 80px;
+
+ 
+    position: relative;
+     bottom: 70px;
+     left: 12px;
+     text-align: center;
+     border: 1px rgba(0, 0, 0, 0) solid;
+     }
+
+     .back_btn:hover{
+        border: 1px rgb(202, 65, 65) solid;
+        border-radius: 7px;
+        cursor: pointer;
+
+     }     
+.botm{
+    height: fit-content;
+    width: 100%;
+    background-color: rgb(197, 185, 185);
+    position: relative;
+    bottom: 0px;
+    margin-bottom: 0px;
+
+}
+.prn{
+    text-align: center;
+}
+.str_text{
+    font-family: cursive;
+    text-shadow: 2px 2px 4px rgb(202, 173, 178);
+    
+
+}
+.box1:hover{
+    text-decoration:underline black ;
+    cursor: pointer;
+
+}
+.image img{
+  position: relative;
+  z-index: 2;;
+}
+   </style>
+  
+</body>
+</html>

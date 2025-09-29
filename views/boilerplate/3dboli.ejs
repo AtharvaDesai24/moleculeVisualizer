@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+     
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body >
+  
+<div class="header">
+   
+    <div class="titl">Molecule visualizer  <i class="fa-solid fa-flask-vial"></i></div>
+</div>
+
+<a href="/chem/<%= id %>">
+    <div class="back_btn"><span style=" position: relative;top: 12px;"><i class="fa-solid fa-left-long"><br></i>Back</span></div>
+
+</a>
+
+
+
+
+     
+
+  <div class="container"> <%- body %></div>
+
+
+
+  <footer>
+<div class="botm">
+
+    <div class="thank"> &nbsp;&nbsp;&nbsp;Created By:- &nbsp; <i class="fa-solid fa-gun"></i>:-</div>
+    <div class="prn">
+  
+   
+     Atharva Sardesai &nbsp; <i class="fa-solid fa-bolt"></i>:-B24IT1122 <br>
+    
+
+    </div>
+</div>
+</footer>
+
+    
+<style>
+  body{
+    margin: 0px;
+    
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+a{
+    text-decoration: none;
+    color: black;
+}
+
+.header{
+    height: 75px;
+    width: 100%;
+     padding-top: 15px;
+    background-color: rgb(99, 213, 203);
+    border-bottom: 6px black;
+    text-align: center;
+    font-size: 32px;
+}
+.back_btn{
+    font-size: 20px;
+    height: 55px;
+    width: 80px;
+
+ 
+    position: relative;
+     bottom: 70px;
+     left: 12px;
+     text-align: center;
+     border: 1px rgba(0, 0, 0, 0) solid;
+     }
+
+     .back_btn:hover{
+        border: 1px rgb(202, 65, 65) solid;
+        border-radius: 7px;
+        cursor: pointer;
+
+     }     
+.botm{
+    height: fit-content;
+    width: 100%;
+    background-color: rgb(197, 185, 185);
+    position: relative;
+    bottom: 0px;
+    margin-bottom: 0px;
+    border-top: 3px black solid;
+
+}
+.prn{
+    text-align: center;
+}
+footer{
+    margin-top: 15px;
+}
+</style>
+</body>
+</html>
